@@ -1,0 +1,8 @@
+Nome: Clínica Sorriso Vivo
+Endereço: Rua das Flores, 123 - Centro
+Horário: Segunda a sexta das 8h às 18h. Sábados das 8h às 12h.
+Serviços e valores:
+- Limpeza (profilaxia): R$ 150
+- Clareamento a laser: R$ 800
+- Avaliação inicial: Gratuita
+Política de agendamento: Para agendar, peça o nome completo do cliente e o melhor período (manhã ou tarde). Nunca invente descontos ou horários específicos sem a confirmação da recepção.
