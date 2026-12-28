@@ -7,6 +7,16 @@ from langgraph.checkpoint.memory import MemorySaver
 
 load_dotenv()
 
+def extrair_texto(conteudo) -> str:
+    """Extrai apenas o texto limpo da resposta do Gemini."""
+    if isinstance(conteudo, list):
+        return "".join(
+            bloco.get("text", "")
+            for bloco in conteudo
+            if isinstance(bloco, dict)
+        )
+    return str(conteudo)
+
 # 1. Tool: lê os dados da empresa
 @tool
 def consultar_info_empresa() -> str:
@@ -50,4 +60,5 @@ if __name__ == "__main__":
             {"messages": [("user", user_input)]},
             config=config
         )
-        print(f"Bot: {resposta['messages'][-1].content}\n")
+        texto_limpo = extrair_texto(resposta["messages"][-1].content)
+        print(f"Bot: {texto_limpo}\n")
